@@ -31,4 +31,4 @@ If for some reason you wish AirlockPlus to disregard CLS rules while still keepi
 **Tip:** if you only want to temporarily disable CLS, it has a setting for `AllowUnrestrictedTransfers` that you can toggle from within the game at any time.
 
 #### `framewait`
-This is an undocumented debug setting; you should have it in your settings file unless you were specifically instructed to add it.
+This is an undocumented debug setting; you should not have it in your settings file unless you were specifically instructed to add it for debugging purposes.
